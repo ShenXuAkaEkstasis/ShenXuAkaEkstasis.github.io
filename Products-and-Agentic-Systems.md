@@ -582,6 +582,20 @@ https://skillhub.cn/skills/user_59867446/depthmotion-ai
 
 ---
 
+# ClawHub / OpenClaw Skill Portfolio
+
+[ClawHub author profile — Shen Xu (@shenxuakaekstasis)](https://docs.clawhub.ai/shenxuakaekstasis)
+
+Three publicly listed agent skills cover China-market strategy, freelance decisions and purchasing research.
+
+- [China Social Media Strategy](https://docs.clawhub.ai/shenxuakaekstasis/skills/china-social-media-strategy-v0-1) — China-market social media strategy and GTM planning. [GitHub](https://github.com/ShenXuAkaEkstasis/china-social-media-strategy-V0.1).
+- [Upwork Bid Decision Assistant (Upwork 投标判断助手)](https://docs.clawhub.ai/shenxuakaekstasis/skills/upwork-bid-decision-assistant) — freelance opportunity, client, competition and bidding assessment. [GitHub](https://github.com/ShenXuAkaEkstasis/upwork-bid-decision-assistant).
+- [AI Shopping Assistant](https://docs.clawhub.ai/shenxuakaekstasis/skills/ai-shopping-assistant-skill) — evidence-based product comparison, price verification and shopping-risk assessment. [GitHub](https://github.com/ShenXuAkaEkstasis/ai-shopping-assistant-skill). The ClawHub release is distinct from the DeepSeek Harness plugin.
+
+The public ClawHub profile, as indexed and checked on December 17, 2026, displayed three skills and approximately **9.4K cumulative downloads** (3.2K, 3.1K and 3.1K respectively). These are rounded platform-reported download counts, not unique users or active installations.
+
+---
+
 # Additional AI and Technical Products
 
 ## DepthMotion AI
@@ -693,6 +707,7 @@ Current implementations include:
 - DSH AI Shopping Assistant
 - DSH AI SaaS Deal Finder
 - Tencent SkillHub portfolio
+- ClawHub / OpenClaw skill portfolio
 - DepthMotion AI
 - Entity Ranking Comparison
 
