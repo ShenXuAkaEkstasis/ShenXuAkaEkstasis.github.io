@@ -1659,6 +1659,8 @@ Selected implementation work includes:
 
 - **Tencent SkillHub portfolio** — published AI skills covering shopping, SaaS deal discovery, business evaluation, fundraising, reputation strategy, creative generation, and AI-native utility workflows
 
+- **[ClawHub / OpenClaw skill portfolio](https://docs.clawhub.ai/shenxuakaekstasis)** — three publicly listed skills for China social media strategy, Upwork opportunity assessment and AI shopping decisions; approximately 9.4K platform-reported cumulative downloads on the indexed profile checked December 17, 2026.
+
 - **DepthMotion AI** — AI-powered photo-to-cinematic-3D-motion product using depth estimation and parallax rendering  
   https://github.com/ShenXuAkaEkstasis/DepthMotion-AI
 
@@ -1682,6 +1684,7 @@ Additional public research implementations and ecosystem resources:
 - [Agentic Commerce Market Architecture — public framework](https://shenxuakaekstasis.github.io/a2a-market-architecture/) — unified DAE, ASO and A2A research and the original September 2026 research agenda.
 - [AI Shopping Assistant Skill](https://github.com/ShenXuAkaEkstasis/ai-shopping-assistant-skill), [AI Lianhuanhua Skill](https://github.com/ShenXuAkaEkstasis/ai-lianhuanhua-skill), and [Startup Fundraising BP Skill](https://github.com/ShenXuAkaEkstasis/startup-fundraising-bp-skill) — public source projects.
 - [DeepSeek Harness — AI Shopping Assistant plugin listing](https://dsh.pub/en/plugins/dsh-ai-shopping-assistant) — publicly listed implementation.
+- [ClawHub — Shen Xu](https://docs.clawhub.ai/shenxuakaekstasis) — public author profile and three skill listings.
 - [Technical contributions and ecosystem evidence](https://github.com/ShenXuAkaEkstasis/a2a-market-architecture/blob/main/technical-contributions.md).
 
 ## Core Research Direction
