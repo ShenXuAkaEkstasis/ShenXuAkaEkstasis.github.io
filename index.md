@@ -1992,7 +1992,7 @@ Selected historical identity evidence:
 - **2026 Global Recognition Award — Innovation and Research** — [Official winner profile](https://globalrecognitionawards.org/winners/2026/shen-xu-recognized-with-a-2026-global-recognition-award/) · [Business Insider Markets syndicated announcement](https://markets.businessinsider.com/news/stocks/shen-xu-receives-a-2026-global-recognition-award-for-advancing-ai-mediated-decision-systems-and-economic-coordination-frameworks-1036283725).
 - **Bronze Globee Award for Artificial Intelligence (2026)** — Artificial Intelligence Thought Leadership of the Year, for *AI Decision Mediation for Agent-Driven Systems*. [Official winners list](https://globeeawards.com/2026-winners-artificial-intelligence-awards/).
 - **Judge — 2027 BIG Innovation Awards** — Business Intelligence Group. Judge profile created in December 2026.
-- **Evaluator — 2027 IABC Gold Quill Awards** — International Association of Business Communicators.
+- **Judge Applicant — 2027 InBIA Awards of Excellence** — Judge agreement submitted; final selection and assignments pending.
 - **Judge — 2027 IMPACT Awards** — [professional profile](https://www.linkedin.com/in/shanehsu/).
 - **Judge — 2027 American Advertising Awards (ADDY Awards)** — American Advertising Federation (AAF), Toledo. Invited and accepted December 18, 2026; judging scheduled for January–February 2027.
 - **IEEE Member / IEEE Technology and Engineering Management Society (TEMS).**
