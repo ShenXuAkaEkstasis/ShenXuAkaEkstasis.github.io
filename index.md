@@ -57,8 +57,23 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
       "mainEntity": {
         "@id": "https://shenxuakaekstasis.github.io/#person"
       },
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-20",
       "mentions": [
+        {
+          "@id": "https://cloud.tencent.com/developer/article/2815353"
+        },
+        {
+          "@id": "https://cloud.tencent.com/developer/article/2813176"
+        },
+        {
+          "@id": "https://cloud.tencent.com/developer/article/2807640"
+        },
+        {
+          "@id": "https://cloud.tencent.com/developer/article/2796164"
+        },
+        {
+          "@id": "https://cloud.tencent.com/developer/article/2788867"
+        },
         {
           "@id": "https://developer.cloud.tencent.com/article/2776622"
         },
@@ -187,6 +202,15 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
         },
         {
           "@id": "https://medium.com/lab-notes/unity-catalog-functions-kept-ai-agents-from-acting-on-stale-memory-7d63e15f992b"
+        },
+        {
+          "@id": "https://developer.aliyun.com/article/1800762"
+        },
+        {
+          "@id": "https://developer.aliyun.com/article/1797805"
+        },
+        {
+          "@id": "https://developer.aliyun.com/article/1790851"
         },
         {
           "@id": "https://developer.aliyun.com/article/1778417"
@@ -428,6 +452,82 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
           "@id": "https://prospeo.io/c/tsplus-group"
         }
       ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cloud.tencent.com/developer/article/2815353",
+      "url": "https://cloud.tencent.com/developer/article/2815353",
+      "headline": "AI 获客能比客户的第一封询价邮件早多久？",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-19",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Tencent Cloud Developer Community"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cloud.tencent.com/developer/article/2813176",
+      "url": "https://cloud.tencent.com/developer/article/2813176",
+      "headline": "AI Agent时代的商业竞争：从产品功能广度到需求匹配精度",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-12-16",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Tencent Cloud Developer Community"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cloud.tencent.com/developer/article/2807640",
+      "url": "https://cloud.tencent.com/developer/article/2807640",
+      "headline": "AI 时代的创业逻辑：先定义商业问题，再决定产品形态",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-12-10",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Tencent Cloud Developer Community"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cloud.tencent.com/developer/article/2796164",
+      "url": "https://cloud.tencent.com/developer/article/2796164",
+      "headline": "AI 专业中间层正在形成：一个尚未被充分认识的商业市场",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-11-27",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Tencent Cloud Developer Community"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cloud.tencent.com/developer/article/2788867",
+      "url": "https://cloud.tencent.com/developer/article/2788867",
+      "headline": "ChatGPT既能投广告，又允许商家入驻：GEO和数字营销将发生什么变化？",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-11-19",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Tencent Cloud Developer Community"
+      }
     },
     {
       "@type": "Article",
@@ -924,6 +1024,51 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
       },
       "citation": {
         "@id": "https://community.databricks.com/t5/community-articles/beyond-chat-history-designing-portable-memory-and-decision/td-p/172381"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://developer.aliyun.com/article/1800762",
+      "url": "https://developer.aliyun.com/article/1800762",
+      "headline": "从2026年关键行业节点看2027年A2A商务：基础设施演进、商业竞争与决策权迁移",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-12-17",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Alibaba Cloud Developer Community"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://developer.aliyun.com/article/1797805",
+      "url": "https://developer.aliyun.com/article/1797805",
+      "headline": "2027年AI商业与营销的五大趋势：当Agent开始参与商业决策",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-12-11",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Alibaba Cloud Developer Community"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://developer.aliyun.com/article/1790851",
+      "url": "https://developer.aliyun.com/article/1790851",
+      "headline": "AI与社区，真的会成为未来的两个中心吗？",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-11-27",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Alibaba Cloud Developer Community"
       }
     },
     {
@@ -1861,6 +2006,11 @@ https://github.com/ShenXuAkaEkstasis/entity-ranking-comparison
 
 ### Tencent Cloud Developer Community — 徐慎Ekstasis
 
+- [AI 获客能比客户的第一封询价邮件早多久？](https://cloud.tencent.com/developer/article/2815353)
+- [AI Agent时代的商业竞争：从产品功能广度到需求匹配精度](https://cloud.tencent.com/developer/article/2813176)
+- [AI 时代的创业逻辑：先定义商业问题，再决定产品形态](https://cloud.tencent.com/developer/article/2807640)
+- [AI 专业中间层正在形成：一个尚未被充分认识的商业市场](https://cloud.tencent.com/developer/article/2796164)
+- [ChatGPT既能投广告，又允许商家入驻：GEO和数字营销将发生什么变化？](https://cloud.tencent.com/developer/article/2788867)
 - [Decision Authority Graph（DAG）：从信息权威到AI决策权威的关系网络](https://developer.cloud.tencent.com/article/2776622)
 - [AI 技术平权之后，为什么企业不会什么都自己做？](https://developer.cloud.tencent.com/article/2768717)
 - [当AI成为主要生产力：从行业竞争、Agent决策权到货币价值的重新思考](https://developer.cloud.tencent.com/article/2766566)
@@ -1895,6 +2045,9 @@ https://github.com/ShenXuAkaEkstasis/entity-ranking-comparison
 
 ### Alibaba Cloud Developer Community — 徐慎
 
+- [从2026年关键行业节点看2027年A2A商务：基础设施演进、商业竞争与决策权迁移](https://developer.aliyun.com/article/1800762)
+- [2027年AI商业与营销的五大趋势：当Agent开始参与商业决策](https://developer.aliyun.com/article/1797805)
+- [AI与社区，真的会成为未来的两个中心吗？](https://developer.aliyun.com/article/1790851)
 - [Reddit的两难：开放是慢性失血，封闭可能失去未来](https://developer.aliyun.com/article/1778417)
 - [FDE可能是AI时代最短命的热门职业：一场注定存在利益冲突的企业交付实验](https://developer.aliyun.com/article/1774891)
 - [从写给人看，到写给AI看：内容生产正在经历一场根本性转变](https://developer.aliyun.com/article/1773347)
