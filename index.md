@@ -8,6 +8,8 @@ My professional background spans six fundraising projects, marketing and operati
 
 My core practice is **business strategy, China go-to-market (GTM), growth, venture building, and technology commercialization**. AI visibility and Agent-to-Agent (A2A) commerce are current strategic specializations, supported by my published work, open-source frameworks, assessment tools, agentic-system prototypes, and product experiments.
 
+**[Selected Marketing & China GTM Cases — original media reports and source evidence](./Selected-Marketing-and-China-GTM-Cases.md)**
+
 ## Venture & Fundraising Experience
 
 My career spans six fundraising-related projects and experience across angel, Series A, Series B+, and Series D-backed technology businesses, combining startup founding, product commercialization, marketing and operations leadership, and external growth advisory work.
@@ -57,7 +59,7 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
       "mainEntity": {
         "@id": "https://shenxuakaekstasis.github.io/#person"
       },
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-26",
       "mentions": [
         {
           "@id": "https://cloud.tencent.com/developer/article/2815353"
@@ -355,6 +357,9 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
         }
       ],
       "hasPart": [
+        {
+          "@id": "https://shenxuakaekstasis.github.io/Selected-Marketing-and-China-GTM-Cases.html"
+        },
         {
           "@id": "https://shenxuakaekstasis.github.io/#case-studies"
         },
@@ -1802,6 +1807,10 @@ Selected experience includes:
 My current work combines business strategy, China market entry, growth advisory, product development, and AI-enabled commercialization, with specialist work in **AI Visibility, Agentic Search, Agentic Commerce, A2A markets, and AI-mediated decision systems**.
 
 ## Selected China GTM & Marketing Case Studies
+
+**[View the complete English marketing case portfolio and original media sources →](./Selected-Marketing-and-China-GTM-Cases.md)**
+
+The portfolio covers BLOCsME, Merubali, Think Rice Think Thailand, TSplus, Selfie Duo Camera, Focus Media and related international brand experience, with explicit distinctions between verified source text and archived references.
 
 - **Selfie Duo Camera (双镜相机) — China market entry and promotion planning | August 25, 2026.** China-market strategy and promotion planning for the iOS dual-camera application. The previously archived article text identifies Shen Xu (徐慎) in this role. [Selfie Duo Camera双镜相机入华，海外应用寻找中国市场增长机会 — Sina News / 新浪新闻](https://news.sina.com.cn/sx/2026-08-25/detail-inipnyqu1583593.shtml). Published media reference; not presented as an independent client endorsement or a measurement of campaign performance.
 - **Merubali (Indonesia) — AI-assisted China market research | November 10, 2026.** Consumer perception, digital market research and brand communication analysis using Expert-Led AI Orchestration (ELAO). The Chinese-language article explicitly names Shen Xu (徐慎). [中国市场AI营销研究案例：印尼零食品牌Merubali — Yesky / 天极网](https://news.yesky.com/hotnews/295/382795.shtml). Syndicated promotional coverage, labeled advertising by the publisher.
