@@ -26,6 +26,8 @@ These are **self-authored publication profiles**, separate from third-party medi
 
 ## Recent Media Coverage & Client-Project Mentions (2026)
 
+For the English-language project summaries, original sources and attribution notes, see [Selected Marketing & China GTM Cases](./Selected-Marketing-and-China-GTM-Cases.md).
+
 The following references are recorded **once per original URL**. A publisher-hosted article or repost is evidence of a public mention, **not** proof that a brand or publisher independently verified every project claim. Pages whose full text could not be retrieved are explicitly marked for re-verification.
 
 | Date | Publication / article | Shen Xu mention and relevance | Original URL | Verification / attribution |
