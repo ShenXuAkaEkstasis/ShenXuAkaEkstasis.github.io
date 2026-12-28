@@ -59,7 +59,7 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
       "mainEntity": {
         "@id": "https://shenxuakaekstasis.github.io/#person"
       },
-      "dateModified": "2026-12-26",
+      "dateModified": "2026-12-29",
       "mentions": [
         {
           "@id": "https://cloud.tencent.com/developer/article/2815353"
@@ -354,6 +354,12 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
         },
         {
           "@id": "https://prospeo.io/c/tsplus-group"
+        },
+        {
+          "@id": "https://stefcheva.com/en/will-websites-matter-ai-agents/"
+        },
+        {
+          "@id": "https://egorithms.com/will-websites-matter-ai-agents-explained/"
         }
       ],
       "hasPart": [
@@ -461,6 +467,12 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
         },
         {
           "@id": "https://prospeo.io/c/tsplus-group"
+        },
+        {
+          "@id": "https://stefcheva.com/en/will-websites-matter-ai-agents/"
+        },
+        {
+          "@id": "https://egorithms.com/will-websites-matter-ai-agents-explained/"
         }
       ]
     },
@@ -1650,6 +1662,44 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
           "@id": "https://shenxuakaekstasis.github.io/#tsplus-group"
         }
       ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://stefcheva.com/en/will-websites-matter-ai-agents/",
+      "url": "https://stefcheva.com/en/will-websites-matter-ai-agents/",
+      "headline": "Will Websites Survive If AI Agents Shop for Us? What the Experts Think",
+      "datePublished": "2026-12-28",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Vyara Stefcheva"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Vyara Stefcheva"
+      },
+      "mentions": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://egorithms.com/will-websites-matter-ai-agents-explained/",
+      "url": "https://egorithms.com/will-websites-matter-ai-agents-explained/",
+      "headline": "Will Websites Still Matter When AI Agents Shop for Us? Explained",
+      "datePublished": "2026-12-28",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Vyara Stefcheva"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Egorithms"
+      },
+      "mentions": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      }
     }
   ]
 }
@@ -2166,6 +2216,8 @@ Community articles are self-authored technical publications, not peer-reviewed v
 **October 2026 — Databricks community experiment.** Following my article on portable agent memory and decision boundaries, Databricks MVP gnakan [responded publicly](https://community.databricks.com/t5/community-articles/beyond-chat-history-designing-portable-memory-and-decision/m-p/173115#M1825) and published an [independent Unity Catalog experiment](https://medium.com/lab-notes/unity-catalog-functions-kept-ai-agents-from-acting-on-stale-memory-7d63e15f992b) examining stale-memory actions and current authorization checks. The follow-up addresses a specific distinction between historical memory and present execution authority; it does not validate the complete DAE, ASO or A2A frameworks or imply corporate endorsement. [Research lineage and scope](https://github.com/ShenXuAkaEkstasis/a2a-market-architecture/blob/main/independent-research.md).
 
 ## Media Interviews & Industry Coverage
+
+- **December 28, 2026 | Vyara Stefcheva / Egorithms** — [Will Websites Survive If AI Agents Shop for Us? What the Experts Think](https://stefcheva.com/en/will-websites-matter-ai-agents/) · [Egorithms English explainer](https://egorithms.com/will-websites-matter-ai-agents-explained/). Shen Xu is featured by name as an independent AI visibility researcher, with a LinkedIn backlink in both English articles. His HARO contribution distinguishes search-driven shopping, where personal AI agents may become the primary shopping interface, from discovery-driven shopping, where consumers may continue to browse directly. See the [attributed passage](https://stefcheva.com/en/will-websites-matter-ai-agents/#dissent) and [expert listing](https://stefcheva.com/en/will-websites-matter-ai-agents/#experts). Original English pages verified December 29, 2026; this is third-party expert commentary from one editorial project, not a peer-reviewed publication or independent validation of ASO or A2A Commerce.
 
 - **November 26, 2026 | South China Morning Post (SCMP)** — [As US and China battle for AI dominance, small fry figure out what works](https://www.scmp.com/news/us/economy-trade-business/article/3375810/us-and-china-battle-ai-dominance-small-fry-figure-out-what-works). In Focus feature by Mark Magnier quoting Shen Xu as an independent AI strategist on US and Chinese AI models, platform integration, information-source differences and operating costs. Independent editorial coverage; not a validation of his research frameworks.
 
