@@ -206,6 +206,9 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
           "@id": "https://medium.com/lab-notes/unity-catalog-functions-kept-ai-agents-from-acting-on-stale-memory-7d63e15f992b"
         },
         {
+          "@id": "https://developer.aliyun.com/article/1808802"
+        },
+        {
           "@id": "https://developer.aliyun.com/article/1802229"
         },
         {
@@ -1047,6 +1050,21 @@ Historical name evidence: [Alibaba Cloud Developer Community — EK (Ekstasis)](
       },
       "citation": {
         "@id": "https://community.databricks.com/t5/community-articles/beyond-chat-history-designing-portable-memory-and-decision/td-p/172381"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://developer.aliyun.com/article/1808802",
+      "url": "https://developer.aliyun.com/article/1808802",
+      "headline": "从ACO、AAIO到B2A与A2A：AI智能体时代的商业模式正在发生什么变化？",
+      "inLanguage": "zh",
+      "author": {
+        "@id": "https://shenxuakaekstasis.github.io/#person"
+      },
+      "datePublished": "2026-12-30",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Alibaba Cloud Developer Community"
       }
     },
     {
@@ -2140,6 +2158,7 @@ https://github.com/ShenXuAkaEkstasis/entity-ranking-comparison
 
 ### Alibaba Cloud Developer Community — 徐慎
 
+- [从ACO、AAIO到B2A与A2A：AI智能体时代的商业模式正在发生什么变化？](https://developer.aliyun.com/article/1808802)
 - [从智能体搜索到智能体商业：ASO、DAE 与 A2A Commerce 的整合理论框架](https://developer.aliyun.com/article/1802229)
 - [从 ChatGPT for Marketing 看营销行业的价值重构：判断力、匹配能力与专业溢价](https://developer.aliyun.com/article/1802219)
 - [从2026年关键行业节点看2027年A2A商务：基础设施演进、商业竞争与决策权迁移](https://developer.aliyun.com/article/1800762)
